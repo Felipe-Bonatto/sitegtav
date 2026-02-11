@@ -1,0 +1,372 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.interface {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px 15px 24px;
+}
+
+.header-top-color {
+  background-color: rgba(93, 160, 236, 0.859);
+}
+
+.logo-tempo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: clamp(150px, 22vw, 230px);
+  height: auto;
+  cursor: pointer;
+}
+
+.tempo-text {
+  padding: 5px 15px;
+  border-right: 1px solid #ffffff;
+}
+
+.tempo-day {
+  margin-top: 5px;
+  text-align: end;
+}
+
+.tempo-text p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.sun {
+  padding: 0 20px;
+  border-left: 1px solid #ffffff;
+}
+
+.sun i {
+  font-size: 46px;
+  color: #ffff00;
+}
+
+.tempo {
+  display: flex;
+}
+
+.pesquisa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.pesquisa input {
+  width: 76%;
+  height: 35px;
+  border: none;
+  font-size: 18px;
+  padding: 0 15px;
+  border-radius: 5px;
+}
+
+.pesquisa button {
+  cursor: pointer;
+  height: 35px;
+  width: 190px;
+  font-size: 18px;
+  border: none;
+  background-color: rgb(28, 142, 136);
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+.pesquisa button:hover {
+  background-color: rgb(20, 100, 96);
+}
+
+.pesquisa i {
+  background-color: #ffffff;
+}
+
+.header-medium {
+  width: 100%;
+  height: 15px;
+  background-color: #eeee03;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #000000;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000c7;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #000000;
+}
+
+nav a:active {
+  color: #000000ac;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  border-right: 1px solid #000000;
+  margin-left: 15px;
+  gap: 7px;
+}
+
+.nav-text {
+  margin-right: 20px;
+}
+
+.final-nav-bar {
+  border-right: none;
+}
+
+.nav-bar i {
+  font-size: 30px;
+  color: rgb(4, 4, 238);
+}
+
+.menu-principal {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.menu-left {
+  width: 70%;
+  height: auto;
+}
+
+.menu-right {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+}
+
+.noticias-left {
+  display: flex;
+  flex-direction: column;
+  background-color: #f2f2f2;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.noticias-left h2 {
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.noticias-left p {
+  text-align: justify;
+  line-height: 25px;
+  letter-spacing: 1px;
+}
+
+.noticias-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: auto;
+}
+
+.propaganda-left {
+  display: flex;
+  flex-direction: row;
+  background-color: #f2f2f2;
+  padding: 20px;
+  gap: 15px;
+}
+
+.propaganda-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 220px;
+  max-width: 220px;
+}
+
+.propaganda-logo h3 {
+  font-weight: 500;
+}
+
+.propaganda-logo img {
+  width: 80px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.propaganda-logo p {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.propaganda-left .propaganda-text p {
+  font-size: 16px;
+  margin-left: 0;
+}
+
+.propaganda-text p {
+  margin: 15px 0 10px 10px;
+  text-align: justify;
+}
+
+.propaganda-text .link-site:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.propaganda-carro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(30, 135, 255);
+  padding: 5px 0 5px 0;
+}
+
+.propaganda-carro img {
+  cursor: pointer;
+  width: 95%;
+}
+
+.propaganda-carro p {
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.propaganda-bleets {
+  background-color: #f2f2f2;
+  padding: 20px 15px 20px 15px;
+}
+
+.propaganda-bleets img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 15px auto;
+  cursor: pointer;
+}
+
+/* =========================
+   Responsividade
+   ========================= */
+
+@media (max-width: 992px) {
+  .interface {
+    padding: 18px 18px 12px 18px;
+  }
+
+  .menu-principal {
+    flex-direction: column;
+  }
+
+  .menu-left,
+  .menu-right {
+    width: 100%;
+  }
+
+  .nav-bar {
+    margin-left: 0;
+    border-right: none;
+    border-bottom: 1px solid #000000;
+    flex: 1 1 240px;
+    justify-content: center;
+    padding: 10px 8px;
+  }
+
+  .final-nav-bar {
+    border-bottom: 1px solid #000000;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-tempo {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .pesquisa {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pesquisa input,
+  .pesquisa button {
+    width: 100%;
+  }
+
+  .propaganda-left {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .propaganda-text p {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .propaganda-logo {
+    flex: none;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-bar i {
+    font-size: 24px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .noticias-left {
+    padding: 18px;
+  }
+
+  .propaganda-bleets {
+    padding: 16px 12px;
+  }
+}
+
+.propaganda-bleets span {
+  color: blue;
+  margin-bottom: 8px;
+}
+
+.propaganda-bleets p {
+  margin-bottom: 10px;
+}
+
+.propaganda-bleets span:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
